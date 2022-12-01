@@ -18,3 +18,7 @@ Sans l’utilisation du design pattern décorateur pour composer un objet d’un
 Le design pattern décorateur va permettre d’avoir un objet décorateur auquel on va ajouter toutes les méthodes de nos différentes options qui seront directement reliées par une implémentation a la classe principale à laquelle on veut rajouter l’option donc notre objet premier.
 
 ![diagrame uml decorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png)
+
+Conclusion décorateur 
+
+En conclusion, le décorateur est un design pattern qui permet de modifier le comportement d’une méthode sans la modifier elle-même et sans l’hériter à outrance. Donc on crée des wrappers pour simplifier le changement de comportement de notre méthode de basse 
