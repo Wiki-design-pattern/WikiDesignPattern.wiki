@@ -28,6 +28,8 @@ Voici le diagramme UML associée à la situation
 
 ![diagrame uml decorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png)
 
+* ###Le Code et explication
+
 Conclusion décorateur 
 
 En conclusion, le décorateur est un design pattern qui permet de modifier le comportement d’une méthode sans la modifier elle-même et sans l’hériter à outrance. Donc on crée des wrappers pour simplifier le changement de comportement de notre méthode de basse 
