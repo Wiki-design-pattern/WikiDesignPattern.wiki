@@ -55,6 +55,29 @@ public interface Personnage{
     int puissance();
 }
 ```
+3-Une fois que nous avons notre personnages on peut le decorer en lui ajoutant une attaque grace a la classe suivante:
+```
+public abstract class Attaque_Decorateur implements Personnage{
+
+    protected  Hero skill;
+
+
+    public Attaque_Decorateur(Hero skill) {
+        this.skill = skill;
+    }
+    public void attaque() {
+        skill.attaque();
+    }
+
+    @Override
+    public int puissance() {
+        return skill.puissance();
+    }
+}
+```
+4-Nous avons le decorateur mais il faut spécifier se que l'on veut decorer sur notre personnage c'est pour cela qui faut crée plusieur classe avec different type d'attaque et statistique en voici l'exemple avec la classe d'attaque de mêlé :
+
+
 
 Conclusion décorateur 
 
