@@ -1,8 +1,9 @@
 | Sommaire |
 |----------|
-|   |
-|          |
-|          |
+| [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#quest-ce-que-cest-) |
+| [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#quels-sont-les-problemes-) |
+| [Comment répondre aux problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#comment-repondre-aux-problemes-) |
+| [Situation concrète](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#situation-concrete) |
 
 
 
@@ -21,7 +22,7 @@ Si on doit initialiser dans un contexte complexifié des objets ainsi que leur d
 Le design pattern façade dans votre code sera une classe avec une interface simpliste qui va permettre de faire la jonction entre vous et la complexité de votre sous-système, cela permettra entre autres de minimiser les dépendances qui sont dans le sous-système et donc de cacher et protéger l’utilisateur (ou client) de la complexité du sous-système.
 
 
-* ### Situation concrète :
+* ### Situation concrète
 
 Un vendeur de figurines d’animé japonais veut vendre ses différentes figurines qui ont chacune des informations que le client veut voir. Pour modéliser cela, nous allons définir des classes pour chaque animé japonais et une interface car chaque classe définit dans l’interface a le même comportement. C’est là que le design pattern façade rentre en jeux. Il va permettre de cacher au client toutes les méthodes de récupération des information de la figurine. On utilisera pour cela une classe qui contiendra toutes les méthodes et qui fera les diffèrents appels, mais aussi la classe façade appelée ici Pattern_utilisateur qui simplifiera la complexité du code.
 
