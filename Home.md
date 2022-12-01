@@ -1,4 +1,4 @@
-Bienvenue sur WikiDesignPattern !
+# Bienvenue sur WikiDesignPattern !
 
 
 
