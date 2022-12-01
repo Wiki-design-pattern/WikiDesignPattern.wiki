@@ -76,9 +76,116 @@ public abstract class Attaque_Decorateur implements Personnage{
 }
 ```
 4-Nous avons le decorateur mais il faut spécifier se que l'on veut decorer sur notre personnage c'est pour cela qui faut crée plusieur classe avec different type d'attaque et statistique en voici l'exemple avec la classe d'attaque de mêlé :
+```
+public class Attaque_de_mélè extends  Attaque_Decorateur {
+    public Attaque_de_mélè(Hero skill) {
+        super(skill);
+    }
+    @Override public void attaque()
+    {
+        skill.attaque();
+        setAttaque_de_mélè(skill);
+    }
+    @Override public int puissance()
+    {
+        return skill.puissance() + 94 ;
 
+    }
 
+    private void setAttaque_de_mélè(Personnage skill)
+    {
+        // Display message whenever function is called
+        System.out.println("-Attaque Spéciale : Epée du witcher");
+    }
+}
+```
 
-Conclusion décorateur 
+5- Maintenant on peut crée une classe mechant (pour le test) qui va encaisser les attaques et avoir un nom :
+```
+public class Mechant {
+    public int pv ;
+    public String Nom;
+
+    public Mechant(int pv, String nom) {
+        this.pv = pv;
+        Nom = nom;
+    }
+
+    public int getPv() {
+        return pv;
+    }
+
+    public String getNom() {
+        return Nom;
+    }
+
+    public void setNom(String nom) {
+        Nom = nom;
+    }
+
+    @Override
+    public String toString() {
+        return "Mechant{" +
+                "pv=" + pv +
+                ", Nom='" + Nom + '\'' +
+                '}';
+    }
+}
+```
+6-Et enfin on peut faire un test dans un main (voici un test pour l'attaque de mêlé):
+```
+import java.util.concurrent.TimeUnit;
+public class Decorator_main   {
+
+    public static void main(String[] args) throws InterruptedException {
+        //Test attaque de base
+
+        //Test attaque de mélè
+        Mechant Eredin = new Mechant(100,"Eredin");
+
+       Personnage Geralt = new Attaque_de_mélè(new Hero());
+
+        System.out.println("Personnage : Geralt ");
+        TimeUnit.SECONDS.sleep(1);
+        System.out.println("Liste d'attaque : \n");
+        TimeUnit.SECONDS.sleep(1);
+        Geralt.attaque();
+        System.out.println("-Niveau de puissance :");
+        System.out.println(Geralt.puissance());
+
+        System.out.println("Geralt vs Eredin\n");
+        System.out.println("Combat en cours.....");
+        TimeUnit.SECONDS.sleep(7);
+        int pv_after_3;
+        pv_after_3 =Eredin.getPv() - Geralt.puissance();
+        System.out.println("Combat terminer");
+        System.out.println("il reste "+pv_after_3+" point de vie a Eredin");
+        if(pv_after_3<= 0){
+            System.out.println("C'est gagner\n");
+        }
+        else{
+            System.out.println("C'est perdu\n");
+        }
+
+    }
+}
+```
+La Sortie associé a se code :
+```
+Personnage : Geralt 
+Liste d'attaque : 
+
+-Attaque de base: coup de poing
+-Attaque Spéciale : Epée du witcher
+-Niveau de puissance :
+100
+Geralt vs Eredin
+
+Combat en cours.....
+Combat terminer
+il reste 0 point de vie a Eredin
+C'est gagner
+```
+* ### Conclusion sur Décorateur :
 
 En conclusion, le décorateur est un design pattern qui permet de modifier le comportement d’une méthode sans la modifier elle-même et sans l’hériter à outrance. Donc on crée des wrappers pour simplifier le changement de comportement de notre méthode de basse 
