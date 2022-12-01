@@ -1,6 +1,6 @@
 ## Décorateur : 
 
-* ### Qu'est-ce que c’est ?
+### Qu'est-ce que c’est ?
 
 Le design pattern, en français 'modèle de conception, Décorateur fait partie des 23 design patterns à exister, ils permettent de rendre un objet plus lisible et ainsi plus facile à tester ou même à modifier, le design pattern Décorateur va lui permettre 'd’emballer' un objet pour lui donner un comportement, mais de manière individuelle, pour ce qui concerne l’héritage, on va privilégier l’utilisation de l’implémentation qu’à l'extension pour éviter les surcharges. Il possède le nom de décorateur 'decorator' en anglais, car il va ajouter une option à une classe sans que ça ne la modifie, c’est un plus que pourra choisir le client s'il le souhaite. Si je peux prendre un exemple de comparaison, on peut prendre l’exemple d’un ordinateur qui va avoir pour objet de base sa tour et auquel on peut rajouter des haut-parleurs, un clavier, un écran donc pour globaliser, on prend un objet concret et on lui ajoute des options sans altérer dans ce cas-là l’objet général qu’est l’ordinateur.
 
