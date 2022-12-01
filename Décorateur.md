@@ -27,6 +27,7 @@ Un jeu vidéo contient des personnages méchants et héros, le méchant dans ce 
  
 <br><br>
 Voici le diagramme UML associée à la situation  :
+<br>
 </i>
 <img src="https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png" width="1000" />
 
