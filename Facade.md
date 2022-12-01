@@ -9,6 +9,8 @@ Le design pattern, en français ‘modèle de conception’, Façade fait partit
 Si on doit initialiser dans un contexte complexifié des objets ainsi que leur dépendance entre elles (entre classes) puis faire appel aux différentes méthodes, donc cela va complexifier la compréhension de ce que l’on code parce que le système va inclure de nombreuses classes qui vont être interdépendantes.
 
 
+
+
 * ###  Comment répondre aux problèmes ?
 
 Le design pattern façade dans votre code sera une classe avec une interface simpliste qui va permettre de faire la jonction entre vous et la complexité de votre sous-système, cela permettra entre autres de minimiser les dépendances qui sont dans le sous-système et donc de cacher et protéger l’utilisateur (ou client) de la complexité du sous-système.
