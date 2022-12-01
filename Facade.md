@@ -1,6 +1,6 @@
 
 
-### * Qu'est-ce que c’est ?
+* ### Qu'est-ce que c’est ?
 
 Le design pattern, en français ‘modèle de conception’, Façade fait partit des 23 design patterns à exister. Ils permettent de rendre un objet plus lisible et ainsi plus facile à tester ou même à modifier. Le design pattern Façade et utilisé très fréquemment dans la programmation orienté objet. Le nom de façade lui a été donné car il permet d’avoir une interface frontale qui cache le code situé en dessous qui lui est plus complexe à comprendre, ce type de conception est nommée structurel. Pour prendre un exemple concret c’est comme voir la façade d’une maison. On voit un beau mur peint mais on ne voit pas la complexité avec les câble électrique, les canalisation ... Et donc, ce modèle-là ne va inclure qu’une seule classe qui va englober toutes les méthodes et qui fera tous les appels nécessaires vers les classe systèmes incluant la méthode utilisée. Il faut donc voir la façade comme une interface qui va cacher la complexité entre nous et le système.
 
