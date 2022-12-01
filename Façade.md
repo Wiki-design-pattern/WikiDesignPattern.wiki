@@ -26,11 +26,135 @@ Le design pattern façade dans votre code sera une classe avec une interface sim
 
 Un vendeur de figurines d’animé japonais veut vendre ses différentes figurines qui ont chacune des informations que le client veut voir. Pour modéliser cela, nous allons définir des classes pour chaque animé japonais et une interface car chaque classe définit dans l’interface a le même comportement. C’est là que le design pattern façade rentre en jeux. Il va permettre de cacher au client toutes les méthodes de récupération des information de la figurine. On utilisera pour cela une classe qui contiendra toutes les méthodes et qui fera les diffèrents appels, mais aussi la classe façade appelée ici Pattern_utilisateur qui simplifiera la complexité du code.
 
+<br><br>
 Voici le diagramme UML associée à la situation 
 
+<img src="https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/facade.png" width="1000" />
 
-![diagrame uml facade](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/facade.png)
 
-Conclusion façade 
+
+* ### Le Code et explications :
+
+1 - On va commencer par créer notre système complexe en commençant par créer un objet catégorie de figurine qui contient un prix, et une forme: 
+```
+public class DragonBallZ implements Animée {
+    public static final String ANSI_RED = "\u001B[31m";
+    public static final String ANSI_RESET = "\u001B[0m";
+
+    @Override
+    public void nom() {
+        System.out.println(ANSI_RED+"Nom : SonGoku"+ANSI_RESET);
+    }
+    @Override
+    public void form() {
+        System.out.println(ANSI_RED+"Form : ssj1"+ANSI_RESET);
+    }
+    @Override
+    public void prix() {
+        System.out.println(ANSI_RED+"Prix : 600 €"+ANSI_RESET);
+    }
+
+}
+```
+2 - On va ensuite créer une classe interface que l'on nomme animée qui est une classe qui va se faire implémenter. (donc qui contient toutes les méthodes de nos catégories de figurine ) : 
+```
+public interface Animée {
+    public void nom();
+    public void prix();
+    public void form();
+}
+```
+3 - Le but a partir de cette etapes et de stocker toute la complexité pour qu'on ne la voie plus pour cela on va crée une classe qui contiendra toute nos cathegorie dans une variable et qui pourra les manipuler au sein de méthode : 
+```
+public class Magasin_de_figurine {
+    private Animée DragonBallZ;
+
+    private Animée attaque_des_titans;
+
+    private Animée Naruto ;
+
+    private Animée OnePiece ;
+
+    public Magasin_de_figurine(){
+        DragonBallZ= new DragonBallZ();
+        attaque_des_titans= new Attaque_des_titans();
+        Naruto= new Naruto();
+        OnePiece= new OnePiece();
+    }
+    public void vente_figurine_DragonBallZ(){
+        DragonBallZ.nom();
+        DragonBallZ.prix();
+        DragonBallZ.form();
+    }
+    public void vente_figurine_attaque_des_titans(){
+        attaque_des_titans.nom();
+        attaque_des_titans.prix();
+        attaque_des_titans.form();
+    }
+    public void vente_figurine_Naruto(){
+        Naruto.nom();
+        Naruto.prix();
+        Naruto.form();
+    }
+    public void vente_figurine_OnePiece(){
+        OnePiece.nom();
+        OnePiece.prix();
+        OnePiece.form();
+    }
+}
+```
+4 - Cette dernière étape et la construction de notre façade avec une classe main qui fait des appels a une classe simplifiant notre système et qui va colon le choix d'animée du client ressortir les informations de figurine sur cette licence :
+```
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+
+public class Pattern_utilisateur{
+    private static int article;
+
+    public static void main(String args[]) throws NumberFormatException, IOException{
+        do{
+            Magasin_de_figurine mag=new Magasin_de_figurine();
+            System.out.println("Choisir un article parmis la liste suivante pour avoir des information");
+            System.out.println("1-Dragon Ball Z"+ANSI_RESET);
+            System.out.println("2-Naruto"+ANSI_RESET);
+            System.out.println("3-OnePiece"+ANSI_RESET);
+            System.out.println("4-L'attaque des titans"+ANSI_PURPLE);
+
+            BufferedReader br=new BufferedReader(new InputStreamReader(System.in));
+            article=Integer.parseInt(br.readLine());
+
+
+            if (article == 1){
+                mag.vente_figurine_DragonBallZ();
+            }
+            else if(article == 2){
+                mag.vente_figurine_Naruto();
+            }
+            else if(article == 3){
+                mag.vente_figurine_OnePiece();
+            }
+
+            else if(article == 4){
+                mag.vente_figurine_attaque_des_titans();
+            }
+
+
+        }while(article !=1 ||article !=2 || article !=3 || article !=4);
+    }
+}
+```
+La Sortie associée à ce code pour l'option 1:
+```
+1-Dragon Ball Z
+2-Naruto
+3-OnePiece
+4-L'attaque des titans
+1
+Nom : SonGoku
+Prix : 600 €
+Form : ssj1
+```
+* ### Conclusion façade 
 
 En conclusion, la façade est un design pattern qui permet de camoufler la partie compliquer d’un programme a l’utilisateur derrière une interface plus simple de compréhension et d’utilisation 
