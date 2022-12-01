@@ -25,7 +25,7 @@ Le design pattern décorateur va permettre d’avoir un objet décorateur auquel
 Un jeu vidéo contient des personnages méchants et héros, le méchant dans ce cas ne sera qu'un sac de PV qui encaisse des attaques du personnage héro, et le héros aura une attaque par défaut avec une certaine puissance pour essayer de battre le méchant et dans ce cas pratique le design pattern décorateur intervient dans la décoration de l’attaques des personnages c’est à dire qu’en plus de son attaque de base il aura une attaque en plus (par exemple une attaque spéciale) qui va ajouter des statistique à la puissance de l’attaque. Et donc pour cela, nous s’aurons une classe Héros qui implémente une interface Personnage contenant l’attaque et la puissance, et enfin le décorateur d'attaque que l’on peut voir comme un sac contenant différent type d’attaque (ils sont dans des classes avec bien sur des statistiques et un nom pour chaque attaque), et optionnellement un main de test de notre code. Donc, concrètement, le design pattern Décorateur permettra d'ajouter les trait d’un personnage sur toutes ses spécificités non présents par défaut.
 
  
-
+<br><br>
 Voici le diagramme UML associée à la situation  :
 </i>
 <img src="https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png" width="1000" />
@@ -33,7 +33,7 @@ Voici le diagramme UML associée à la situation  :
 
 * ### Le Code et explications :
 
-1-Nous allons tout dabord crée notre Hero:
+1 - Nous allons tout d'abord crée notre Hero:
 ```
 public class Hero implements Personnage {
 
@@ -48,7 +48,7 @@ public class Hero implements Personnage {
     }
 }
 ```
-2-Nous créons ensuite l'interface contenant nos méthodes :
+2 - Nous créons ensuite l'interface contenant nos méthodes :
 ```
 public interface Personnage{
 
@@ -56,7 +56,7 @@ public interface Personnage{
     int puissance();
 }
 ```
-3-Une fois que nous avons notre personnages on peut le decorer en lui ajoutant une attaque grace a la classe suivante:
+3 - Une fois que nous avons notre personnage, on peut le décorer en lui ajoutant une attaque grâce a la classe suivante :
 ```
 public abstract class Attaque_Decorateur implements Personnage{
 
@@ -76,7 +76,7 @@ public abstract class Attaque_Decorateur implements Personnage{
     }
 }
 ```
-4-Nous avons le decorateur mais il faut spécifier se que l'on veut decorer sur notre personnage c'est pour cela qui faut crée plusieur classe avec different type d'attaque et statistique en voici l'exemple avec la classe d'attaque de mêlé :
+4 - Nous avons le décorateur, mais il faut spécifier ce que l'on veut décorer sur notre personnage, c'est pour cela qui faut crée plusieurs classe avec diffèrent type d'attaque et statistique en voici l'exemple avec la classe d'attaque de mêlé :
 ```
 public class Attaque_de_mélè extends  Attaque_Decorateur {
     public Attaque_de_mélè(Hero skill) {
@@ -101,7 +101,7 @@ public class Attaque_de_mélè extends  Attaque_Decorateur {
 }
 ```
 
-5- Maintenant on peut crée une classe mechant (pour le test) qui va encaisser les attaques et avoir un nom :
+5 - Maintenant on peut crée une classe mechant (pour le test) qui va encaisser les attaques et avoir un nom :
 ```
 public class Mechant {
     public int pv ;
@@ -133,7 +133,7 @@ public class Mechant {
     }
 }
 ```
-6-Et enfin on peut faire un test dans un main (voici un test pour l'attaque de mêlé):
+6 - Et enfin, on peut faire un test dans un main (voici un test pour l'attaque de mêlé):
 ```
 import java.util.concurrent.TimeUnit;
 public class Decorator_main   {
@@ -171,7 +171,7 @@ public class Decorator_main   {
     }
 }
 ```
-La Sortie associé a se code :
+La Sortie associée a ce code :
 ```
 Personnage : Geralt 
 Liste d'attaque : 
@@ -189,5 +189,5 @@ C'est gagner
 ```
 * ### Conclusion sur Décorateur :
 <i>
-En conclusion, le décorateur est un design pattern qui permet de modifier le comportement d’une méthode sans la modifier elle-même et sans l’hériter à outrance. Donc on crée des wrappers pour simplifier le changement de comportement de notre méthode de basse 
+En conclusion, le décorateur est un design pattern qui permet de modifier (en ajoutant) le comportement d’une méthode sans la modifier elle-même et sans l’hériter à outrance. Donc on crée des wrappers pour simplifier le changement de comportement de notre méthode de base.
 </i>
