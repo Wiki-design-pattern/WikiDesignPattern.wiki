@@ -3,6 +3,7 @@
 |----------|
 | [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#quest-ce-que-cest-) |
 | [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#quels-sont-les-probl%C3%A8mes-) |
+|  |
 
 * ### Qu'est-ce que c’est ?
 
@@ -17,7 +18,7 @@ Sans l’utilisation du design pattern décorateur pour composer un objet d’un
 
 Le design pattern décorateur va permettre d’avoir un objet décorateur auquel on va ajouter toutes les méthodes de nos différentes options qui seront directement reliées par une implémentation a la classe principale à laquelle on veut rajouter l’option donc notre objet premier.
 
-Situation concrète : 
+* ### Situation concrète : 
 
 Un jeux vidéo contient des personnages méchants et héro, le méchant dans ce cas ne sera qu'un sac de PV qui encaisse des attaques du personnage héro, et le héros aura une attaque par défaut avec une certaine puissance pour essayer de battre le méchant et dans ce cas pratique le design pattern décorateur intervient dans la décoration de l’attaques des personnages c’est à dire qu’en plus de son attaque de base il aura une attaque en plus (par exemple une attaque spéciale) qui va ajouter des statistique à la puissance de l’attaque. Et donc pour cela nous s’auront une classe Hero qui implement une interface Personnage contenant l’attaque et la puissance, et enfin le décorateur d'attaque que l’on peut voir comme un sac contenant différent type d’attaque (ils sont dans des classes avec bien sur des statistiques et un nom pour chaque attaque), et optionnellement un main de test de notre code. Donc concrètement le design pattern Décorateur la permettra de chaque les trait d’un personnage sur toute ses spécificités.  
 
