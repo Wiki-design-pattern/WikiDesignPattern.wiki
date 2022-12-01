@@ -31,3 +31,7 @@ Voici le diagramme UML associée à la situation
 
 
 ![diagrame uml facade](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/facade.png)
+
+Conclusion façade 
+
+En conclusion, la façade est un design pattern qui permet de camoufler la partie compliquer d’un programme a l’utilisateur derrière une interface plus simple de compréhension et d’utilisation 
