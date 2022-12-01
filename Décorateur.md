@@ -1,10 +1,10 @@
-
 | Sommaire |
 |----------|
 | [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#quest-ce-que-cest-) |
 | [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#quels-sont-les-probl%C3%A8mes-) |
 | [Situation concrète](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#situation-concr%C3%A8te-) |
 | [Le code et explications](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#le-code-et-explications-) |
+|[Conclusion sur Décorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#conclusion-sur-d%C3%A9corateur)|
 
 
 * ### Qu'est-ce que c’est ?
