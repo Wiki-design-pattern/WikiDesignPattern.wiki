@@ -4,6 +4,8 @@
 | [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#quest-ce-que-cest-) |
 | [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#quels-sont-les-probl%C3%A8mes-) |
 | [Situation concrète](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#situation-concr%C3%A8te-) |
+| [Le code et explications](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#le-code-et-explications-) |
+
 
 * ### Qu'est-ce que c’est ?
 
@@ -28,7 +30,29 @@ Voici le diagramme UML associée à la situation
 
 ![diagrame uml decorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png)
 
-* ### Le Code et explication
+* ### Le Code et explications :
+`public class Attaque_de_mélè extends  Attaque_Decorateur {
+    public Attaque_de_mélè(Hero skill) {
+        super(skill);
+    }
+    @Override public void attaque()
+    {
+        skill.attaque();
+        setAttaque_de_mélè(skill);
+    }
+    @Override public int puissance()
+    {
+        return skill.puissance() + 94 ;
+
+    }
+
+    private void setAttaque_de_mélè(Personnage skill)
+    {
+        // Display message whenever function is called
+        System.out.println("-Attaque Spéciale : Epée du witcher");
+    }
+}
+`
 
 Conclusion décorateur 
 
