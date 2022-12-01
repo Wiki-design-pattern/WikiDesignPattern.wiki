@@ -5,8 +5,8 @@ Le design pattern, en français ‘modèle de conception’, Décorateur fait pa
 
 ### Quels sont les problèmes ?
 
-Sans l’utilisation du design pattern décorateur pour composer un objet d’une option ou de sa composition (importante ou pas) il faut faire plusieurs objets qui sont les mêmes que l’on a déjà à laquelle on va rajouter leur option, c’est-à-dire si je reprends mon exemple précèdent que je vais devoir par exemple crée un objet combinat mon objet ordinateur à lequel je vais ajouter l’option clavier, autre exemple venant du site "refactoring guru" avec un client qui veut recevoir des notifications de Facebook, stack et sms et qui va devoir pour cela créé des objet notification avec tous les réseaux diffèrent c’est à dire une notification avec Facebook et stack, une seulement sur Facebook etc.… Donc, sur des très gros projets, cela deviendrait difficilement gérable.
+Sans l’utilisation du design pattern décorateur pour composer un objet d’une option ou de sa composition (importante ou pas) il faut faire plusieurs objets qui sont les mêmes que l’on a déjà à laquelle on va rajouter leur option, c’est-à-dire si je reprends mon exemple précèdent que je vais devoir par exemple crée un objet combinat mon objet ordinateur à lequel je vais ajouter l’option clavier, autre exemple venant du site [refactoring guru](https://refactoring.guru/fr) avec un client qui veut recevoir des notifications de Facebook, stack et sms et qui va devoir pour cela créé des objet notification avec tous les réseaux diffèrent c’est à dire une notification avec Facebook et stack, une seulement sur Facebook etc.… Donc, sur des très gros projets, cela deviendrait difficilement gérable.
 
-[refactoring guru](https://refactoring.guru/fr)
+
 
 Le design pattern décorateur va permettre d’avoir un objet décorateur auquel on va ajouter toutes les méthodes de nos différentes options qui seront directement reliées par une implémentation a la classe principale à laquelle on veut rajouter l’option donc notre objet premier.
