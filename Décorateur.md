@@ -171,7 +171,7 @@ public class Decorator_main   {
     }
 }
 ```
-La Sortie associée a ce code :
+La Sortie associée à ce code :
 ```
 Personnage : Geralt 
 Liste d'attaque : 
