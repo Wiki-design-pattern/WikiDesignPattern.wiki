@@ -28,3 +28,6 @@ Le design pattern façade dans votre code sera une classe avec une interface sim
 Un vendeur de figurines d’animé japonais veut vendre ses différentes figurines qui ont chacune des informations que le client veut voir. Pour modéliser cela, nous allons définir des classes pour chaque animé japonais et une interface car chaque classe définit dans l’interface a le même comportement. C’est là que le design pattern façade rentre en jeux. Il va permettre de cacher au client toutes les méthodes de récupération des information de la figurine. On utilisera pour cela une classe qui contiendra toutes les méthodes et qui fera les diffèrents appels, mais aussi la classe façade appelée ici Pattern_utilisateur qui simplifiera la complexité du code.
 
 Voici le diagramme UML associée à la situation 
+
+
+![diagrame uml facade](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/facade.png)
