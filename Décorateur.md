@@ -31,7 +31,8 @@ Voici le diagramme UML associée à la situation
 ![diagrame uml decorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png)
 
 * ### Le Code et explications :
-`public class Attaque_de_mélè extends  Attaque_Decorateur {
+`
+public class Attaque_de_mélè extends  Attaque_Decorateur {
     public Attaque_de_mélè(Hero skill) {
         super(skill);
     }
