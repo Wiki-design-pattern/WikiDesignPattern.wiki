@@ -156,7 +156,7 @@ Nom : SonGoku
 Prix : 600 €
 Form : ssj1
 ```
-* ### Conclusion façade 
+* ### Conclusion sur Façade 
 <i>
 En conclusion, la façade est un design pattern qui permet de camoufler la partie compliquer d’un programme a l’utilisateur derrière une interface plus simple de compréhension et d’utilisation.
 </i>
