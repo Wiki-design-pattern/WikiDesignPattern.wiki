@@ -10,3 +10,5 @@ Sans l’utilisation du design pattern décorateur pour composer un objet d’un
 
 
 Le design pattern décorateur va permettre d’avoir un objet décorateur auquel on va ajouter toutes les méthodes de nos différentes options qui seront directement reliées par une implémentation a la classe principale à laquelle on veut rajouter l’option donc notre objet premier.
+
+
