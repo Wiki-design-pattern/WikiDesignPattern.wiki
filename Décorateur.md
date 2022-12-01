@@ -28,7 +28,7 @@ Voici le diagramme UML associée à la situation
 
 ![diagrame uml decorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/decorateur.png)
 
-* ###Le Code et explication
+* ### Le Code et explication
 
 Conclusion décorateur 
 
