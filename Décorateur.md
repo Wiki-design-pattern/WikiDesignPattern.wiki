@@ -32,27 +32,27 @@ Voici le diagramme UML associée à la situation
 
 * ### Le Code et explications :
 
+1-Nous allons tout dabord crée notre Hero:
 ```
-public class Attaque_de_mélè extends  Attaque_Decorateur {
-    public Attaque_de_mélè(Hero skill) {
-        super(skill);
-    }
-    @Override public void attaque()
-    {
-        skill.attaque();
-        setAttaque_de_mélè(skill);
-    }
-    @Override public int puissance()
-    {
-        return skill.puissance() + 94 ;
+public class Hero implements Personnage {
 
-    }
-
-    private void setAttaque_de_mélè(Personnage skill)
+    @Override
+    public void attaque()
     {
-        // Display message whenever function is called
-        System.out.println("-Attaque Spéciale : Epée du witcher");
+        System.out.println("-Attaque de base: coup de poing");
     }
+    public int puissance(){
+        int p = 6;
+        return p;
+    }
+}
+```
+2-Nous créons ensuite l'interface contenant nos méthodes :
+```
+public interface Personnage{
+
+    void attaque();
+    int puissance();
 }
 ```
 
