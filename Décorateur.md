@@ -5,7 +5,7 @@
 | [Situation concrète](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#situation-concr%C3%A8te-) |
 | [Le code et explications](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#le-code-et-explications-) |
 |[Conclusion sur Décorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur#conclusion-sur-d%C3%A9corateur)|
-
+<img src="https://www.opencodez.com/wp-content/uploads/2018/06/Java-Design-Patterns-Decorator-Pattern.png" alt="drawing" width="200" ALIGN=RIGHT/>
 
 * ### Qu'est-ce que c’est ?
 
