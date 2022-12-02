@@ -12,7 +12,7 @@ Voici les lien vers nos deux page d'analyse de patterns :
 </strong>
 
 
-:large_blue_diamond: [décorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur)
+:large_blue_diamond: [Décorateur](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/D%C3%A9corateur)
 
 :large_blue_diamond: [Facade](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade)
 
