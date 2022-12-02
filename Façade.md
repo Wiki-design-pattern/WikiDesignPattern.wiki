@@ -1,7 +1,7 @@
 | Sommaire |
 |----------|
 | [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#quest-ce-que-cest-) |
-| [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#quels-sont-les-probl%C3%A8mes-) |
+| [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#conclusion-sur-fa%C3%A7ade) |
 | [Comment répondre aux problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#comment-r%C3%A9pondre-aux-probl%C3%A8mes-) |
 | [Situation concrète](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#conclusion-sur-fa%C3%A7ade) |
 |[Conclusion sur Façade](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#conclusion-sur-fa%C3%A7ade)|
