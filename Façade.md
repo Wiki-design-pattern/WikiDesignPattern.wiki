@@ -1,6 +1,6 @@
 | Sommaire |
 |----------|
-| [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Facade#quest-ce-que-cest-) |
+| [Qu'est-ce que c'est ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#quest-ce-que-cest-) |
 | [Quels sont les problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#quels-sont-les-probl%C3%A8mes-) |
 | [Comment répondre aux problèmes ?](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#comment-r%C3%A9pondre-aux-probl%C3%A8mes-) |
 | [Situation concrète](https://github.com/Wiki-design-pattern/WikiDesignPattern/wiki/Fa%C3%A7ade#situation-concr%C3%A8te) |
