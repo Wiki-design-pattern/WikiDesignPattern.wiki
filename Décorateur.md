@@ -14,12 +14,11 @@ Le design pattern, en français 'modèle de conception', Décorateur fait partie
 
 * ### Quels sont les problèmes ?
 <i>
-Sans l’utilisation du design pattern décorateur pour composer un objet d’une option ou de sa composition (importante ou pas) il faut faire plusieurs même objets que l’on a déjà auxquels on va rajouter une ou plusieurs options, c’est-à-dire si je reprends mon exemple précédent, je vais devoir par exemple crée un objet combinat mon objet ordinateur auquel je vais ajouter l’option clavier, autre exemple venant du site [refactoring guru](https://refactoring.guru/fr) avec un client qui veut recevoir des notifications de Facebook, stack et sms et qui va devoir pour cela créé des objets notification avec tous les réseaux différents c’est à dire une notification avec Facebook et stack, une seulement sur Facebook etc.… Donc, sur de très gros projets, cela deviendrait difficilement gérable.
-
-
-
+Sans l’utilisation du design pattern décorateur pour composer un objet d’une option ou de sa composition (importante ou pas) il faut faire plusieurs même objets que l’on a déjà auxquels on va rajouter une ou plusieurs options, c’est-à-dire si je reprends mon exemple précédent, je vais devoir par exemple crée un objet combinat mon objet ordinateur auquel je vais ajouter l’option clavier, autre exemple venant du site [refactoring guru](https://refactoring.guru/fr) avec un client qui veut recevoir des notifications de Facebook, stack et sms et qui va devoir pour cela créé des objets notification avec tous les réseaux différents c’est à dire une notification avec Facebook et stack, une seulement sur Facebook etc… Donc, sur de très gros projets, cela deviendrait difficilement gérable.
 Le design pattern décorateur va permettre d’avoir un objet décorateur auquel on va ajouter toutes les méthodes de nos différentes options qui seront directement reliées par une implémentation à la classe principale à laquelle on veut rajouter l’option donc notre objet premier.
 </i>
+
+
 * ### Situation concrète : 
 <i>
 Un jeu vidéo contient des personnages méchants et héros, le méchant dans ce cas ne sera qu'un sac de PV qui encaisse des attaques du personnage héros, et le héros aura une attaque par défaut avec une certaine puissance pour essayer de battre le méchant. Dans ce cas pratique le design pattern décorateur intervient dans la décoration de l’attaque des personnages, c’est à dire qu’en plus de son attaque de base il aura une attaque en plus (par exemple une attaque spéciale) qui va ajouter des statistiques à la puissance de l’attaque. Et donc pour cela, nous aurons une classe Héros qui implémente une interface Personnage contenant l’attaque et la puissance, et enfin le décorateur d'attaque que l’on peut voir comme un sac contenant différents types d’attaque (ils sont dans des classes avec bien sur des statistiques et un nom pour chaque attaque). On peut aussi utiliser un main de test pour notre code. Donc, concrètement, le design pattern Décorateur permettra d'ajouter les traits d’un personnage sur toutes ses spécificités non présentes par défaut.
