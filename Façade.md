@@ -28,7 +28,7 @@ Le design pattern façade dans votre code sera une classe avec une interface sim
 Un vendeur de figurines d’animé japonais veut vendre ses différentes figurines qui ont chacune des informations que le client veut voir. Pour modéliser cela, nous allons définir des classes pour chaque animé japonais et une interface car chaque classe définit dans l’interface a le même comportement. C’est là que le design pattern façade rentre en jeux. Il va permettre de cacher au client toutes les méthodes de récupération des information de la figurine. On utilisera pour cela une classe qui contiendra toutes les méthodes et qui fera les diffèrents appels, mais aussi la classe façade appelée ici Pattern_utilisateur qui simplifiera la complexité du code.
 </i>
 <br><br>
-Voici le diagramme UML associée à la situation :
+Voici le diagramme UML associé à la situation :
 <br>
 <img src="https://github.com/Wiki-design-pattern/WikiDesignPattern/blob/main/facade.png" width="1000" />
 
@@ -36,9 +36,9 @@ Voici le diagramme UML associée à la situation :
 
 * ### Le Code et explications :
 
-1 - On va commencer par créer notre système complexe en commençant par créer un objet catégorie de figurine qui contient un prix, et une forme: 
+1 - On va commencer par créer notre système complexe en commençant par créer un objet catégorie de figurine qui contient un nom, un prix et une forme: 
 ```
-public class DragonBallZ implements Animée {
+public class DragonBallZ implements Anime {
     public static final String ANSI_RED = "\u001B[31m";
     public static final String ANSI_RESET = "\u001B[0m";
 
@@ -47,8 +47,8 @@ public class DragonBallZ implements Animée {
         System.out.println(ANSI_RED+"Nom : SonGoku"+ANSI_RESET);
     }
     @Override
-    public void form() {
-        System.out.println(ANSI_RED+"Form : ssj1"+ANSI_RESET);
+    public void forme() {
+        System.out.println(ANSI_RED+"Forme : ssj1"+ANSI_RESET);
     }
     @Override
     public void prix() {
@@ -57,24 +57,24 @@ public class DragonBallZ implements Animée {
 
 }
 ```
-2 - On va ensuite créer une classe interface que l'on nomme animée qui est une classe qui va se faire implémenter. (donc qui contient toutes les méthodes de nos catégories de figurine ) : 
+2 - On va ensuite créer une classe interface nommée animé qui est une classe qui va se faire implémenter. (donc qui contient toutes les méthodes de nos catégories de figurines) : 
 ```
-public interface Animée {
+public interface Anime {
     public void nom();
     public void prix();
-    public void form();
+    public void forme();
 }
 ```
-3 - Le but a partir de cette etapes et de stocker toute la complexité pour qu'on ne la voie plus pour cela on va crée une classe qui contiendra toute nos cathegorie dans une variable et qui pourra les manipuler au sein de méthode : 
+3 - Le but a partir de cette étape est de cacher toute la complexité pour qu'on ne la voie plus. Pour cela, on va créer une classe qui contiendra toutes nos catégories dans une variable et qui pourra les manipuler au sein d'une méthode : 
 ```
 public class Magasin_de_figurine {
-    private Animée DragonBallZ;
+    private Anime DragonBallZ;
 
-    private Animée attaque_des_titans;
+    private Anime attaque_des_titans;
 
-    private Animée Naruto ;
+    private Anime Naruto ;
 
-    private Animée OnePiece ;
+    private Anime OnePiece ;
 
     public Magasin_de_figurine(){
         DragonBallZ= new DragonBallZ();
@@ -85,26 +85,26 @@ public class Magasin_de_figurine {
     public void vente_figurine_DragonBallZ(){
         DragonBallZ.nom();
         DragonBallZ.prix();
-        DragonBallZ.form();
+        DragonBallZ.forme();
     }
     public void vente_figurine_attaque_des_titans(){
         attaque_des_titans.nom();
         attaque_des_titans.prix();
-        attaque_des_titans.form();
+        attaque_des_titans.forme();
     }
     public void vente_figurine_Naruto(){
         Naruto.nom();
         Naruto.prix();
-        Naruto.form();
+        Naruto.forme();
     }
     public void vente_figurine_OnePiece(){
         OnePiece.nom();
         OnePiece.prix();
-        OnePiece.form();
+        OnePiece.forme();
     }
 }
 ```
-4 - Cette dernière étape et la construction de notre façade avec une classe main qui fait des appels a une classe simplifiant notre système et qui va colon le choix d'animée du client ressortir les informations de figurine sur cette licence :
+4 - Cette dernière étape est la construction de notre façade avec une classe main qui fait des appels à une autre classe simplifiant notre système et qui va renvoyer le choix d'animé du client et ressortir les informations de la figurine de cette licence :
 ```
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -154,9 +154,9 @@ La Sortie associée à ce code pour l'option 1:
 1
 Nom : SonGoku
 Prix : 600 €
-Form : ssj1
+Forme : ssj1
 ```
 * ### Conclusion sur Façade 
 <i>
-En conclusion, la façade est un design pattern qui permet de camoufler la partie compliquer d’un programme a l’utilisateur derrière une interface plus simple de compréhension et d’utilisation.
+En conclusion, la façade est un design pattern qui permet de camoufler la partie compliqué d’un programme à l’utilisateur derrière une interface plus simple de compréhension et d’utilisation.
 </i>
